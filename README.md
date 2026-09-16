@@ -1,46 +1,61 @@
 # Hospital Management System Database
 
+A SQL Server database project for managing core hospital operations and relationships between patients, doctors, departments, appointments, and billing records.
+
 ## Project Overview
 
-Hospital Management System Database developed using SQL Server.
+This project demonstrates relational database design and practical SQL Server concepts through a hospital management scenario.
 
-The system manages:
+### Main Areas
 
-- Patients
-- Doctors
-- Departments
-- Appointments
-- Billing
-
-## SQL Concepts Implemented
-
-- DDL Commands
-- DML Commands
-- DQL Commands
-- Constraints
-- Aggregate Functions
-- GROUP BY
-- HAVING
-- Joins
-- Subqueries
-- Views
-- Stored Procedures
-- Functions
-- Triggers
-- Indexes
+- Patient management
+- Doctor and department management
+- Appointment records
+- Billing information
+- Relationships between hospital entities
 
 ## Database Tables
 
-1. Department
-2. Doctor
-3. Patient
-4. Appointment
-5. Billing
+| Table | Purpose |
+| --- | --- |
+| Department | Stores hospital department information |
+| Doctor | Stores doctor information and department relationships |
+| Patient | Stores patient information |
+| Appointment | Stores patient-doctor appointment records |
+| Billing | Stores billing information |
 
-## Tools Used
+## SQL Concepts Demonstrated
 
-- SQL Server
-- SSMS
+- DDL and DML
+- DQL queries
+- Primary and foreign key constraints
+- Aggregate functions
+- `GROUP BY` and `HAVING`
+- Joins
+- Subqueries
+- Views
+- Stored procedures
+- User-defined functions
+- Triggers
+- Indexes
+
+## Tools
+
+- Microsoft SQL Server
+- SQL Server Management Studio (SSMS)
+
+## How to Use
+
+1. Open the SQL scripts in SQL Server Management Studio.
+2. Create or select the target database.
+3. Execute the table and data-definition scripts in the required order.
+4. Run the queries, procedures, functions, and other database objects to explore the project.
+
+> Add the exact script filenames and execution order here if the repository contains multiple SQL files.
+
+## What This Project Demonstrates
+
+This project demonstrates practical SQL skills including relational data modeling, querying across related tables, reusable database objects, data integrity, and basic database performance concepts.
 
 ## Author
 
